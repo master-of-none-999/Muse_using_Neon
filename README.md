@@ -1,4 +1,4 @@
-# my-agent
+# Muse_using_Neon
 
 Single source of truth for **Muse** (**包包**), a personal AI assistant working for **Lau**.
 
@@ -39,7 +39,7 @@ Single source of truth for **Muse** (**包包**), a personal AI assistant workin
 
 ## Git & Cross-Device Workflow
 
-Keep `my-agent` synchronized so Lau can seamlessly continue work on **PC or Mac**:
+Keep `Muse_using_Neon` synchronized so Lau can seamlessly continue work on **PC or Mac**:
 
 1. **Before starting work:** Always run `git pull` to fetch the latest state.
 2. **After finishing work:** Always commit changes and run `git push`.
